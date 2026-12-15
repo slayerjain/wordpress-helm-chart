@@ -2,7 +2,7 @@
 # highest risk under mod_php, which this apache image uses). Pinned by digest
 # because exact tags like 6.9.0-apache stop being rebuilt and silently keep a
 # vulnerable PHP; bump tag + digest together to pick up future PHP patches.
-FROM wordpress:7.1.3-php8.3-apache@sha256:f3e6835fa7d4a5b786615c24b67ec70816e06ebd517d31276bef423e49dfd126
+FROM wordpress:7.2.0-php8.3-apache@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b
 
 # Run commands as root
 USER root
